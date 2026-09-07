@@ -1,0 +1,12 @@
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "prasad-karwa-contact",
+  "main": "src/index.js",
+  "compatibility_date": "2025-09-01",
+  "send_email": [
+    {
+      "name": "EMAIL",
+      "destination_address": "prasad@happyfying.com"
+    }
+  ]
+}
