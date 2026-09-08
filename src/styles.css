@@ -271,6 +271,18 @@ body.has-cursor .cursor.is-on {
   background: rgba(244, 239, 230, 0.08);
 }
 
+.section-cta {
+  margin: 2.4rem 0 0;
+}
+
+.section-cta .btn {
+  min-height: 3.15rem;
+  padding: 0.75rem 1.45rem;
+  white-space: normal;
+  text-align: center;
+  max-width: 100%;
+}
+
 .nav-cta {
   background: #fff;
   color: var(--ink);
@@ -791,9 +803,18 @@ body.has-cursor .cursor.is-on {
   color: var(--ink);
 }
 
+.intro .section-cta {
+  grid-column: 1 / -1;
+  margin-top: 0.4rem;
+}
+
 .intro .eyebrow,
 .intro a {
   color: var(--red-d);
+}
+
+.intro a.btn-fill {
+  color: #fff;
 }
 
 .intro-copy p + p {
@@ -1415,6 +1436,11 @@ details p {
 .form input:focus,
 .form select:focus,
 .form textarea:focus {
+  outline: 2px solid var(--red);
+  border-color: transparent;
+}
+
+.form select.is-prefilled {
   outline: 2px solid var(--red);
   border-color: transparent;
 }

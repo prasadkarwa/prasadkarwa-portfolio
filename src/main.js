@@ -55,6 +55,7 @@ function boot() {
   customCursor();
   mobileNav();
   leadForm();
+  prefillNeedFromCtas();
 }
 
 function leadForm() {
@@ -114,6 +115,28 @@ function leadForm() {
     } finally {
       button.disabled = false;
     }
+  });
+}
+
+function prefillNeedFromCtas() {
+  const select = document.querySelector("#lead-form select[name='need']");
+  if (!select) return;
+
+  const applyNeed = (need) => {
+    const match = [...select.options].some((option) => option.value === need);
+    if (!match) return;
+    select.value = need;
+    select.dispatchEvent(new Event("change", { bubbles: true }));
+    select.classList.remove("is-prefilled");
+    void select.offsetWidth;
+    select.classList.add("is-prefilled");
+    window.setTimeout(() => select.classList.remove("is-prefilled"), 1800);
+  };
+
+  document.querySelectorAll("a[href='#contact'][data-need]").forEach((link) => {
+    link.addEventListener("click", () => {
+      applyNeed(link.dataset.need);
+    });
   });
 }
 
