@@ -8,3 +8,7 @@ dist
 Happyfying Solutions Profile.pdf
 Prasad Karwa Resume (1).pdf
 /prasad.jpg
+src/fonts/*
+!src/fonts/README.md
+Pk portfolio/
+client logos/
