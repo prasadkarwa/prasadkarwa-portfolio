@@ -7,7 +7,8 @@ gsap.registerPlugin(ScrollTrigger);
 const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
 
-document.querySelector("[data-year]").textContent = new Date().getFullYear();
+const yearEl = document.querySelector("[data-year]");
+if (yearEl) yearEl.textContent = new Date().getFullYear();
 
 const loader = document.querySelector("[data-loader]");
 const loaderBar = loader?.querySelector("i");
@@ -55,7 +56,6 @@ function boot() {
   customCursor();
   mobileNav();
   leadForm();
-  prefillNeedFromCtas();
 }
 
 function leadForm() {
@@ -133,7 +133,10 @@ function prefillNeedFromCtas() {
     window.setTimeout(() => select.classList.remove("is-prefilled"), 1800);
   };
 
-  document.querySelectorAll("a[href='#contact'][data-need]").forEach((link) => {
+  const fromQuery = new URLSearchParams(window.location.search).get("need");
+  if (fromQuery) applyNeed(fromQuery);
+
+  document.querySelectorAll("a[href='#contact'][data-need], a[data-need][href*='#contact']").forEach((link) => {
     link.addEventListener("click", () => {
       applyNeed(link.dataset.need);
     });
@@ -277,3 +280,5 @@ function mobileNav() {
     });
   });
 }
+
+prefillNeedFromCtas();
