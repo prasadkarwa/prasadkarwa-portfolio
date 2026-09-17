@@ -79,10 +79,18 @@ function leadForm() {
     const button = form.querySelector('button[type="submit"]');
     const name = (form.elements.namedItem("name")?.value || "").trim();
     const email = (form.elements.namedItem("email")?.value || "").trim();
+    const phone = (form.elements.namedItem("phone")?.value || "").trim();
     const brand = (form.elements.namedItem("brand")?.value || "").trim();
     const need = (form.elements.namedItem("need")?.value || "").trim();
     const message = (form.elements.namedItem("message")?.value || "").trim();
     const honey = (form.elements.namedItem("_honey")?.value || "").trim();
+
+    const phoneDigits = phone.replace(/\D/g, "");
+    if (phoneDigits.length < 8) {
+      showStatus(status, "err", "Please add a valid contact number.");
+      form.elements.namedItem("phone")?.focus();
+      return;
+    }
 
     button.disabled = true;
     showStatus(status, "wait", "Sending…");
@@ -94,7 +102,7 @@ function leadForm() {
           Accept: "application/json",
           "Content-Type": "application/json",
         },
-        body: JSON.stringify({ name, email, brand, need, message, _honey: honey }),
+        body: JSON.stringify({ name, email, phone, brand, need, message, _honey: honey }),
       });
       const data = await res.json().catch(() => ({}));
 

@@ -65,4 +65,4 @@ Education: BE, Smt. Kashibai Navale College of Engineering (2014–2018). Illino
 
 ## Contact
 
-Use the form on the site or email prasad@happyfying.com. Form emails arrive as: Website Lead - {name} from {brand/project}.
+Use the form on the site or email prasad@happyfying.com. Required: name, email, contact number, message. Form emails arrive as: Website Lead - {name} from {brand/project}.

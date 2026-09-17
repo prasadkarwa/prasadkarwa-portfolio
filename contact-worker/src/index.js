@@ -80,18 +80,21 @@ export default {
 
     const name = String(data.name || "").trim();
     const email = String(data.email || "").trim();
+    const phone = String(data.phone || "").trim();
     const brand = String(data.brand || "").trim();
     const need = String(data.need || "").trim();
     const message = String(data.message || "").trim();
+    const phoneDigits = phone.replace(/\D/g, "");
 
-    if (!name || !email || !message || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-      return json({ ok: false, error: "Name, email and message are required." }, 400, origin);
+    if (!name || !email || !phone || !message || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || phoneDigits.length < 8) {
+      return json({ ok: false, error: "Name, email, contact number and message are required." }, 400, origin);
     }
 
     const subject = `Website Lead - ${name} from ${brand || "website"}`;
     const text = [
       `Name: ${name}`,
       `Email: ${email}`,
+      `Phone: ${phone}`,
       `Brand: ${brand || "—"}`,
       `Need: ${need || "—"}`,
       "",
