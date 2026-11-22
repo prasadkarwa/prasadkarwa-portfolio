@@ -6,3 +6,10 @@
 
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
+
+/ai/*
+  Content-Type: text/markdown; charset=utf-8
+
+/llms-full.md
+  Content-Type: text/markdown; charset=utf-8
+

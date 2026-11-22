@@ -6,7 +6,8 @@
   "description": "Personal portfolio of Prasad Karwa — growth consultant who executes.",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "generate": "node scripts/render-seo-pages.mjs && node scripts/ai-pages.mjs",
+    "build": "npm run generate && vite build",
     "preview": "vite preview",
     "pages:dev": "npm run build && wrangler pages dev dist",
     "pages:deploy": "npm run build && wrangler pages deploy dist --project-name=prasad-karwa"

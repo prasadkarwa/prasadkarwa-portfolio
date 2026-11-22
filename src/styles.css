@@ -811,7 +811,8 @@ body.has-cursor .cursor.is-on {
 .faq,
 .contact,
 .tools,
-.audiences {
+.audiences,
+.served {
   padding: 6.5rem 1.25rem;
 }
 
@@ -1510,10 +1511,41 @@ details p {
 .footer-nav {
   width: 100%;
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(4, 1fr);
   gap: 1.4rem 2rem;
   margin-bottom: 1.2rem;
   font-size: 0.92rem;
+}
+
+.served {
+  padding: 6.5rem 1.25rem;
+}
+
+.served .section-head p a {
+  color: #fff;
+  border-bottom: 1px solid rgba(255, 42, 42, 0.55);
+}
+
+.served-links {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem 0.7rem;
+  max-width: 72rem;
+}
+
+.served-links a {
+  display: inline-flex;
+  padding: 0.45rem 0.85rem;
+  border: 1px solid var(--line-light);
+  border-radius: 999px;
+  font-size: 0.92rem;
+}
+
+.served-links a:hover {
+  border-color: rgba(255, 42, 42, 0.55);
 }
 
 .footer-nav p {
@@ -1793,6 +1825,10 @@ details p {
 }
 
 @media (max-width: 1280px) {
+  .footer-nav {
+    grid-template-columns: 1fr 1fr;
+  }
+
   .stats,
   .brand-grid,
   .service-grid,
@@ -1993,7 +2029,8 @@ details p {
   .faq,
   .contact,
   .tools,
-  .audiences {
+  .audiences,
+  .served {
     padding: 4.2rem 1.1rem;
   }
 }

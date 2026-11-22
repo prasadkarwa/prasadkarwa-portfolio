@@ -29,16 +29,39 @@ const footerNav = `      <div class="footer-nav">
         <div>
           <p>Offers</p>
           <a href="/performance-marketing/">Performance marketing</a>
+          <a href="/lead-generation/">Lead generation</a>
           <a href="/growth-strategy/">Growth strategy</a>
           <a href="/creator-growth/">Creator growth</a>
           <a href="/landing-pages/">Landing pages &amp; AI tools</a>
         </div>
         <div>
+          <p>Ads / media</p>
+          <a href="/google-ads/">Google Ads</a>
+          <a href="/meta-ads/">Meta ads</a>
+          <a href="/facebook-ads/">Facebook ads</a>
+          <a href="/instagram-ads/">Instagram ads</a>
+          <a href="/search-engine-marketing/">SEM</a>
+          <a href="/social-media-marketing/">Social media</a>
+        </div>
+        <div>
+          <p>Locations</p>
+          <a href="/pune-growth-partner/">Pune</a>
+          <a href="/bengaluru/">Bengaluru</a>
+          <a href="/gurugram/">Gurugram</a>
+          <a href="/delhi/">Delhi</a>
+          <a href="/noida/">Noida</a>
+          <a href="/ahmedabad/">Ahmedabad</a>
+          <a href="/surat/">Surat</a>
+          <a href="/indore/">Indore</a>
+          <a href="/hyderabad/">Hyderabad</a>
+          <a href="/kolkata/">Kolkata</a>
+        </div>
+        <div>
           <p>Who it’s for</p>
           <a href="/wellness-yoga-marketing/">Wellness &amp; yoga brands</a>
           <a href="/education-mission-orgs/">Education &amp; mission orgs</a>
-          <a href="/pune-growth-partner/">Pune growth partner</a>
           <a href="/solutions/">All solutions</a>
+          <a href="/llms-full.md">AI brief (Markdown)</a>
         </div>
       </div>`;
 
@@ -639,7 +662,10 @@ ${footerNav}
 mkdirSync(join(root, "solutions"), { recursive: true });
 writeFileSync(join(root, "solutions/index.html"), hubHtml());
 
+const skipDirs = new Set(["performance-marketing", "pune-growth-partner"]);
+
 for (const page of pages) {
+  if (skipDirs.has(page.dir)) continue;
   mkdirSync(join(root, page.dir), { recursive: true });
   writeFileSync(join(root, page.dir, "index.html"), pageHtml(page));
 }

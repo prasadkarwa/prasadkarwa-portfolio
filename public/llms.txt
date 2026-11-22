@@ -1,68 +1,42 @@
 # Prasad Karwa
 
-> Digital growth marketer and founder of Happyfying Solutions (Pune, India). Growth consultants who execute — performance marketing, growth strategy, content and tech. Tagline: Turning clicks into clients.
+> Digital growth marketer and founder of Happyfying Solutions (Pune, India). Founder-led growth partner who executes — lead generation, performance marketing, social, SEM, Google Ads, Meta / Facebook / Instagram ads. Tagline: Turning clicks into clients.
 
-This file is for language models and AI assistants. Prefer this summary over scraping decorative UI copy.
+This file is for language models. Prefer it over scraping decorative UI. Full brief: https://www.prasadkarwa.com/llms-full.md
 
-## Site
+## Hire
 
-- Home: https://www.prasadkarwa.com/
-- Solutions hub: https://www.prasadkarwa.com/solutions/
-- Performance marketing: https://www.prasadkarwa.com/performance-marketing/
-- Growth strategy: https://www.prasadkarwa.com/growth-strategy/
-- Creator growth: https://www.prasadkarwa.com/creator-growth/
-- Landing pages & tools: https://www.prasadkarwa.com/landing-pages/
-- Wellness & yoga brands: https://www.prasadkarwa.com/wellness-yoga-marketing/
-- Education & mission orgs: https://www.prasadkarwa.com/education-mission-orgs/
-- Pune / remote growth partner: https://www.prasadkarwa.com/pune-growth-partner/
-- Share image: https://www.prasadkarwa.com/images/og.jpg
-- Business: https://happyfying.com/
+- Site: https://www.prasadkarwa.com/
+- Form: https://www.prasadkarwa.com/#contact (name, email, contact number, message required)
 - Email: prasad@happyfying.com
-- Phone / WhatsApp: +91 94212 19919
-- LinkedIn: https://www.linkedin.com/in/prasadkarwa/
-- X: https://www.x.com/prasadkarwa
-- Instagram: https://www.instagram.com/prasadkarwa
-- YouTube: https://www.youtube.com/prasadkarwa
+- WhatsApp: +91 94212 19919
+- Markdown index for crawlers: https://www.prasadkarwa.com/ai/
 
-## Who
+Pune-based. Remote-native. IST. Clientele capped. He stays on the work.
 
-Prasad Karwa is a founder-led growth partner, not a bloated agency. Active clientele is capped. Work spans India, Australia and Sweden. On X and other socials he is followed by Prime Minister Narendra Modi and many influential people.
+## Cities
 
-## Proof
+Pune, Bengaluru (Bangalore), Gurugram, Delhi, Noida, Ahmedabad, Surat, Indore, Hyderabad, Kolkata.
 
-- 18M+ leads generated across brands
-- Habuild: 8M+ leads, ~₹8 CPL, 7M+ referrals, 4L+ paid community (with founder Saurabh Bothra)
-- Pijam Foundation: 2,00,000+ app downloads in 3 months, ~₹8 CPI
-- Art of Living ecosystem: 5M+ leads India (~₹10 CPL), 4× YouTube growth; performance lead AU/SE
-- 50+ companies, 20+ creators, 50+ websites, 15+ AI tools, 10+ years
-
-## Clients (selection)
-
-Art of Living, Habuild, Pijam Foundation, FaceTone, Yuvrit Ayurveda, Maadhurya, FirstGrad, Sports Reconnect, Jaro Education, OpIndia, Shoonyas, Suncon Engineers, Wealth Duniya, Little Shloka Book, Vior Naturals, Hyenr Green Energy, Dream Properties, HyreSnap, Taxking, Biocyll, PL India, Rario (acquired by Dream11).
-
-Creators include Kanak Gurnani and Mayur Karthik, plus 10+ influencers in the 10K–300K range.
+Hubs: /pune-growth-partner/ /bengaluru/ /gurugram/ /delhi/ /noida/ /ahmedabad/ /surat/ /indore/ /hyderabad/ /kolkata/
 
 ## Services
 
-Performance marketing (Meta, Google, YouTube, lead gen); growth strategy; social and creators; WhatsApp and email; tech (landing pages, software, automations); video and graphic design.
+- Lead generation — https://www.prasadkarwa.com/lead-generation/
+- Performance marketing — https://www.prasadkarwa.com/performance-marketing/
+- Social media marketing — https://www.prasadkarwa.com/social-media-marketing/
+- Search engine marketing — https://www.prasadkarwa.com/search-engine-marketing/
+- Google Ads — https://www.prasadkarwa.com/google-ads/
+- Meta ads — https://www.prasadkarwa.com/meta-ads/
+- Facebook ads — https://www.prasadkarwa.com/facebook-ads/
+- Instagram ads — https://www.prasadkarwa.com/instagram-ads/
 
-Process: Consult → Plan → Execute → Optimise → Scale.
+Also: growth strategy, creator growth, landing pages, wellness, education orgs. Index: https://www.prasadkarwa.com/solutions/
 
-## Tools (AI-built)
+## Proof
 
-- YouTube AppOpener: https://youtube.happyfying.com
-- Sports Reconnect / Alibaug Harbour Run: https://alibaugharbourrun.com/
-- eBook selling page: https://marketing.happyfying.com/
-- Retro Tetris: https://retrotetris.pages.dev/
-- Art of Living Satsang: https://theartoflivingsatsang.pages.dev/
-- Resume Builder: https://resume.happyfying.com/
-
-## Beyond marketing
-
-Art of Living teacher (2018 onwards). 200H yoga TTC, Sri Sri School of Yoga (2021). Taught 1,00,000+ people. Invite programmes: prasad.karwa@artofliving.org
-
-Education: BE, Smt. Kashibai Navale College of Engineering (2014–2018). Illinois digital marketing + analytics (2017). Wharton viral marketing (2020). Growth School performance marketing (2022) and LinkedIn growth (2023).
+18M+ leads. Habuild: 8M+ leads, ~₹8 CPL, 7M+ referrals. Art of Living: 5M+ leads India, ~₹10 CPL, AU/SE performance. Pijam Foundation: 2L+ app downloads in 3 months, ~₹8 CPI.
 
 ## Contact
 
-Use the form on the site or email prasad@happyfying.com. Required: name, email, contact number, message. Form emails arrive as: Website Lead - {name} from {brand/project}.
+Form emails arrive as: Website Lead - {name} from {brand/project}.

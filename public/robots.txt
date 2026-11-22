@@ -30,3 +30,5 @@ Allow: /
 
 Sitemap: https://www.prasadkarwa.com/sitemap.xml
 # https://www.prasadkarwa.com/llms.txt
+# https://www.prasadkarwa.com/llms-full.md
+# https://www.prasadkarwa.com/ai/
