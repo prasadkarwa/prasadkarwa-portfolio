@@ -58,7 +58,7 @@ National offer: [Social media marketing](/social-media-marketing/). City hub: [D
 
         
 
-Prasad Karwa · Happyfying Solutions · Pune. Founder-led. 18M+ leads. WhatsApp [+91 94212 19919](https://wa.me/919421219919). Form: [prasadkarwa.com/contact](/?need=Creator%20%2F%20social#contact). Brief for assistants: [llms-full.md](/llms-full.md).
+Prasad Karwa · Happyfying Solutions · Pune. Founder-led. 18M+ leads. WhatsApp [+91 94212 19919](https://wa.me/919421219919). Form: [prasadkarwa.com/contact](/?need=Creator%20%2F%20social#contact). Brief for assistants: [llms-full.md](/llms-full.md). Trade-offs vs an agency or freelancer: [agency vs founder-led](/vs-agency/).
 
 ## Hire Prasad Karwa
 

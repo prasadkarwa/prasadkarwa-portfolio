@@ -15,6 +15,7 @@ const nav = `        <a href="/#work">Work</a>
             <a href="/growth-strategy/">Growth strategy</a>
             <a href="/creator-growth/">Creator growth</a>
             <a href="/landing-pages/">Landing pages &amp; tools</a>
+            <a href="/vs-agency/">Agency vs founder-led</a>
             <p class="nav-sub-label">Who it’s for</p>
             <a href="/wellness-yoga-marketing/">Wellness &amp; yoga</a>
             <a href="/education-mission-orgs/">Education &amp; mission orgs</a>
@@ -60,6 +61,7 @@ const footerNav = `      <div class="footer-nav">
           <p>Who it’s for</p>
           <a href="/wellness-yoga-marketing/">Wellness &amp; yoga brands</a>
           <a href="/education-mission-orgs/">Education &amp; mission orgs</a>
+          <a href="/vs-agency/">Agency vs founder-led</a>
           <a href="/solutions/">All solutions</a>
           <a href="/llms-full.md">AI brief (Markdown)</a>
         </div>
@@ -569,6 +571,7 @@ function hubHtml() {
     ["wellness-yoga-marketing", "Wellness & yoga brands", "Community-scale wellness without cheapening the practice.", "/images/seo-wellness-yoga.jpg"],
     ["education-mission-orgs", "Education & mission orgs", "Growth inside programmes, courses and movements.", "/images/seo-education-mission.jpg"],
     ["pune-growth-partner", "Pune / remote India", "Founder-led partner from Pune. Remote across India and abroad.", "/images/seo-pune-partner.jpg"],
+    ["vs-agency", "Agency vs founder-led", "When an agency, freelancer, in-house team, or this studio is the fit.", "/images/seo-growth-strategy.jpg"],
   ]
     .map(
       ([slug, title, blurb, img]) => `        <a class="solution-card" href="/${slug}/">

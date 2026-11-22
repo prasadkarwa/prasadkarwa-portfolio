@@ -24,6 +24,9 @@ Plain-text versions of Prasad Karwa service and city pages. HTML originals are l
 - [Hyderabad](/ai/hyderabad.md) — https://www.prasadkarwa.com/hyderabad/
 - [Kolkata](/ai/kolkata.md) — https://www.prasadkarwa.com/kolkata/
 
+## Choose
+- [Agency vs founder-led](/ai/vs-agency.md) — https://www.prasadkarwa.com/vs-agency/
+
 ## City × service (Pune, Bengaluru, Delhi, Gurugram, Noida)
 - [Lead generation · Pune](/ai/lead-generation-pune.md)
 - [Performance marketing · Pune](/ai/performance-marketing-pune.md)

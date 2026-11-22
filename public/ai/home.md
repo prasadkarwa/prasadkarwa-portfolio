@@ -19,6 +19,11 @@ Lead generation, performance marketing, social media marketing, search engine ma
 
 Pune (base), Bengaluru / Bangalore, Gurugram, Delhi, Noida, Ahmedabad, Surat, Indore, Hyderabad, Kolkata. Remote-native. IST.
 
+## vs an agency
+
+Traditional agency = layers. Freelancer = often media-only. This studio = founder on the work, capped roster.
+Full trade-offs: https://www.prasadkarwa.com/vs-agency/
+
 ## Proof
 
 18M+ leads. Habuild ~₹8 CPL at 8M+ leads. Art of Living 5M+ leads India. Pijam Foundation 2L+ app downloads in 3 months.
