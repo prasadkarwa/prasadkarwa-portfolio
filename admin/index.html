@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lead admin — Prasad Karwa</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Outfit:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body class="admin-page">
+    <main class="admin-shell">
+      <p class="eyebrow">Happyfying · lead magnets</p>
+      <h1>Admin</h1>
+
+      <section class="admin-card" data-admin-login>
+        <h2>Sign in</h2>
+        <form class="form" data-admin-login-form>
+          <label>
+            Password
+            <input type="password" name="password" required autocomplete="current-password" />
+          </label>
+          <button class="btn btn-fill" type="submit">Open admin</button>
+          <p class="form-status" data-admin-login-status hidden></p>
+        </form>
+      </section>
+
+      <section class="admin-card" data-admin-app hidden>
+        <div class="admin-toolbar">
+          <p data-admin-crumb>Lead pages</p>
+          <button class="btn btn-ghost" type="button" data-admin-logout>Sign out</button>
+        </div>
+        <div data-admin-pages></div>
+        <div data-admin-table hidden>
+          <div class="admin-toolbar">
+            <button class="btn btn-ghost" type="button" data-admin-back>← All pages</button>
+            <a class="btn btn-fill" data-admin-csv href="#">Download CSV</a>
+          </div>
+          <div class="admin-table-wrap">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Date</th>
+                  <th>Time (IST)</th>
+                  <th>Name</th>
+                  <th>Company</th>
+                  <th>Contact</th>
+                  <th>Email</th>
+                  <th>Wants marketing</th>
+                </tr>
+              </thead>
+              <tbody data-admin-rows></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="/src/admin.js"></script>
+  </body>
+</html>

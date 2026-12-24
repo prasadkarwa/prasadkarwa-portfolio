@@ -11,21 +11,29 @@ const skip = new Set([
   "contact-worker",
   "scripts",
   "prompts",
+  "schema",
+  "private",
   ".git",
 ]);
+
+function collectHtml(dir, keyPrefix, input) {
+  for (const name of readdirSync(dir)) {
+    if (skip.has(name) || name.startsWith(".")) continue;
+    const full = join(dir, name);
+    if (!statSync(full).isDirectory()) continue;
+    const index = join(full, "index.html");
+    const key = keyPrefix ? `${keyPrefix}-${name}` : name;
+    if (existsSync(index)) input[key] = index;
+    collectHtml(full, key, input);
+  }
+}
 
 function htmlInputs() {
   const input = {
     main: resolve(__dirname, "index.html"),
     notFound: resolve(__dirname, "404.html"),
   };
-  for (const name of readdirSync(__dirname)) {
-    if (skip.has(name)) continue;
-    const dir = join(__dirname, name);
-    if (!statSync(dir).isDirectory()) continue;
-    const index = join(dir, "index.html");
-    if (existsSync(index)) input[name] = index;
-  }
+  collectHtml(__dirname, "", input);
   return input;
 }
 

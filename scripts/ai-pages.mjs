@@ -884,6 +884,7 @@ const extraHtml = [
   "/landing-pages/",
   "/wellness-yoga-marketing/",
   "/education-mission-orgs/",
+  "/local-business-lead-generation/",
 ];
 const locs = [
   ...extraHtml.map((p) => `${SITE}${p === "/" ? "/" : p}`),

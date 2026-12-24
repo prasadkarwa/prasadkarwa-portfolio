@@ -13,3 +13,11 @@
 /llms-full.md
   Content-Type: text/markdown; charset=utf-8
 
+/admin
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store
+
+/admin/*
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store
+

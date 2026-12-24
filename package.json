@@ -10,6 +10,7 @@
     "build": "npm run generate && vite build",
     "preview": "vite preview",
     "pages:dev": "npm run build && wrangler pages dev dist",
+    "db:migrate": "wrangler d1 execute prasad-karwa-leads --local --file=schema/leads.sql && wrangler d1 execute prasad-karwa-leads --remote --file=schema/leads.sql",
     "pages:deploy": "npm run build && wrangler pages deploy dist --project-name=prasad-karwa"
   },
   "devDependencies": {

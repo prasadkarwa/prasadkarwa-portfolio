@@ -2,5 +2,18 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "prasad-karwa",
   "compatibility_date": "2025-09-01",
-  "pages_build_output_dir": "./dist"
+  "pages_build_output_dir": "./dist",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "prasad-karwa-leads",
+      "database_id": "971c58f3-b9c7-4536-adad-1ca6792eafd8"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "FILES",
+      "bucket_name": "prasad-karwa-files"
+    }
+  ]
 }
